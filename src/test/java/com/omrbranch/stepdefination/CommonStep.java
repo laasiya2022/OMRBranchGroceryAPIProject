@@ -10,6 +10,7 @@ import io.cucumber.java.en.Then;
 
 
 public class CommonStep extends BaseClass{
+	//add3d for testing
 	@Then("User should verify the status code is {int}")
 	public void userShouldVerifyTheStatusCodeIs(Integer int1) {
 		int statusCode = getStatusCode(TC001_LoginStep.globalData.getResponse());
